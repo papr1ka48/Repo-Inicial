@@ -1,0 +1,3 @@
+Nombre: servidor01
+Sistema operativo: Ubuntu Server
+Memoria RAM: 8 GB
